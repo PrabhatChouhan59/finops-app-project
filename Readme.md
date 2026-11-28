@@ -19,7 +19,7 @@ Orchestration	Kubernetes (KIND)
 Monitoring	Prometheus
 OS	Ubuntu 24.04
 
-'''
+
 📁 Project Structure
 finops/
 │
@@ -41,7 +41,8 @@ finops/
 │   └── prometheus.yaml
 │
 └── README.md
-'''
+
+
 ⚙️ Prerequisites
 
 Ensure the following tools are installed:
